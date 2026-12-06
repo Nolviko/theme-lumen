@@ -1,9 +1,9 @@
 {
   "id": "lumen",
   "parent": "default",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "engine": 1,
-  "minimum_php": "8.4.27",
+  "minimum_php": "8.2.35",
   "assets": [
     "lumen.css"
   ],
